@@ -203,19 +203,19 @@ streamlit run app.py
 
 ## 📌 Market Metrics
 
-(images/market_metrics.png)
+![Market Metrics](images/market_metrics.png)
 
 ---
 
 ## 📈 Institutional Candlestick Charts
 
-(images/charts.png)
+![Charts](images/charts.png)
 
 ---
 
 ## 📋 Live Market Watchlist
 
-(images/market_watchlist.png)
+![Market Watchlist](images/market_watchlist.png)
 
 ---
 
@@ -316,3 +316,16 @@ B.Tech ECE Student | Python Developer | FinTech Enthusiast | Data Analytics Lear
 # ⭐ If You Like This Project
 
 Consider starring the repository to support the project.
+
+
+
+
+
+
+
+
+
+
+
+ 
+
