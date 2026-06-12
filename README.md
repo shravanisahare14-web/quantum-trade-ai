@@ -152,7 +152,7 @@ stock-market-data-analyser/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/quantum-trade-ai.git
+git clone https://github.com/shravanisahare14-web/quantum-trade-ai.git
 ```
 
 ---
